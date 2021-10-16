@@ -6,7 +6,7 @@ logical operations. You can change between modes by clicking on the button on th
 
 ## Transform Mode
 
-You can add new symbols to the canvas by pressing any alphameric key.
+You can add new symbols to the canvas by pressing any alphabetical key (A-Z).
 
 Shift + Click and drag will create a new cut. You can click and drag along its border to resize it
 
