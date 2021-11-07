@@ -20,12 +20,12 @@ to perform logical transformations with.
 ### Insertion 
 
 Insertion allows you to insert a new subgraph at an odd level.
-First select a target cut at an odd level with Shift + Click, then click the "insertion button" on the right. This will open a window with a smaller canvas similar to transform mode to draw a new subgraph. Once finished creating the graph, press "insert" to insert the subgraph back onto the canvas, into the target cut. 
+First select a target cut at an odd level with Shift + Click, then click the "Insertion" button on the right. This will open a window with a smaller canvas similar to transform mode to draw a new subgraph. Once finished creating the graph, press "insert" to insert the subgraph back onto the canvas, into the target cut. 
 
 ### Erasure
 
-Erase a graph from an even level
--- *todo*
+Erasure allows you to delete a single subgraph at an even level. First, select a target cut at an even level with Shift + Click, then click
+the "Erasure" button on the right.
 
 ### Double Cut
 
